@@ -132,7 +132,6 @@ li + li { border-left: 1px solid #e5ba7847; }
 li svg { width: 1.7em; stroke-width: 1.5; }
 small { display: block; color: #c5b8d0; font-weight: 400; font-size: .78rem; }
 footer { position: relative; flex-wrap: wrap; margin-bottom: 0; border-top: 1px solid #dfac653d; padding: 1.2rem 0; color: #d8c9df; }
-footer span { color: #b4a5c0; }
 summary { cursor: pointer; padding: .7rem 0; color: #ffe1ac; }
 details p {
   position: absolute;
@@ -162,5 +161,4 @@ details p {
   li { flex-direction: column; padding: 0; width: 33%; gap: .3rem; font-size: .94rem; text-align: center; }
   small { font-size: .68rem; }
   footer { padding: .65rem 0 1.25rem; }
-  footer span { text-align: center; width: 100%; }
 }
