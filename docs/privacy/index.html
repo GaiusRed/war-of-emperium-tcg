@@ -7,49 +7,74 @@
   <meta name="description" content="How TeksTrader handles your game data, how to request account deletion and how to cancel a request.">
   <link rel="canonical" href="https://tekstrader.com/privacy/">
   <link rel="icon" href="/assets/emperium.svg">
-  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/site.css?v=2">
 </head>
-<body class="policy">
+<body class="policy" id="top">
   <header>
-    <div class="brand"><img src="/assets/emperium.svg" alt="">TeksTrader</div>
+    <a class="brand" href="/"><img src="/assets/emperium.svg" alt="">TeksTrader</a>
     <nav aria-label="Site">
-      <a href="/">Home</a>
-      <a href="/terms/">Terms of Use</a>
+      <a href="/privacy/" aria-current="page">Privacy<span> Policy</span></a>
+      <a href="/terms/">Terms<span> of Use</span></a>
     </nav>
   </header>
   <main>
-    <h1>Privacy Policy</h1>
-    <p>Effective <time datetime="2026-12-31">December 31, 2026</time></p>
-    <p>Erik Gaius Capistrano (GaiusRed) operates TeksTrader and is responsible for your personal data in War of Emperium Trader's Card Game. The game is in restricted testing for players aged 18 or older.</p>
-    <p><a href="#deletion">Request account deletion or cancel a request</a></p>
+    <div class="masthead">
+      <span>War of Emperium TCG</span>
+      <h1>Privacy Policy</h1>
+      <p>Effective <time datetime="2026-12-31">December 31, 2026</time></p>
+    </div>
+    <div class="document">
+      <aside>
+        <details open>
+          <summary>On this page</summary>
+          <nav aria-label="On this page">
+            <a href="#playing">Visiting the site and playing</a>
+            <a href="#storage">Cookies and device storage</a>
+            <a href="#accounts">Planned account features</a>
+            <a href="#deletion">Account deletion and cancellation</a>
+            <a href="#retention">How long we keep data</a>
+            <a href="#rights">Privacy questions and complaints</a>
+          </nav>
+        </details>
+        <script>
+          if (matchMedia("(max-width: 880px)").matches)
+            document.querySelector("details").open = false;
+        </script>
+      </aside>
+      <article>
+        <p>Erik Gaius Capistrano (GaiusRed) operates TeksTrader and is responsible for your personal data in War of Emperium Trader's Card Game. The game is in restricted testing for players aged 18 or older.</p>
+        <p><a href="#deletion">Request account deletion or cancel a request</a></p>
 
-    <h2>Visiting the site and playing</h2>
-    <p>GitHub Pages hosts this public site and logs visitors’ IP addresses for security. You can read these pages without signing in.</p>
-    <p>Cloudflare hosts the game. Cloudflare Access checks who can enter a test. Its logs can include your email, IP address, the time of your attempt and whether you got in. We use access logs to investigate unauthorized activity and game logs to diagnose errors.</p>
-    <p>We save your seat, moves and match results so you can resume a duel and review what happened. Your opponent sees the shared board and public moves. Your hand stays private until a rule reveals a card.</p>
-    <p>If you choose Smart Bot when it’s available, we send the bot’s hand, the public game state and possible moves to OpenAI to choose a move. We leave out your account details and hidden cards. Other duel modes skip this step.</p>
+        <h2 id="playing">Visiting the site and playing</h2>
+        <p>GitHub Pages hosts this public site and logs visitors’ IP addresses for security. You can read these pages without signing in.</p>
+        <p>Cloudflare hosts the game. Cloudflare Access checks who can enter a test. Its logs can include your email, IP address, the time of your attempt and whether you got in. We use access logs to investigate unauthorized activity and game logs to diagnose errors.</p>
+        <p>We save your seat, moves and match results so you can resume a duel and review what happened. Your opponent sees the shared board and public moves. Your hand stays private until a rule reveals a card.</p>
+        <p>If you choose Smart Bot when it’s available, we send the bot’s hand, the public game state and possible moves to OpenAI to choose a move. We leave out your account details and hidden cards. Other duel modes skip this step.</p>
 
-    <h2>Cookies and device storage</h2>
-    <p>Cookies keep you signed in and identify your duel seat. Your browser tab can hold a match ID and an invitation. Local storage remembers settings such as sound and reduced motion, and which duels you hosted. Clearing site data can reset your preferences and prevent you from resuming a duel.</p>
+        <h2 id="storage">Cookies and device storage</h2>
+        <p>Cookies keep you signed in and identify your duel seat. Your browser tab can hold a match ID and an invitation. Local storage remembers settings such as sound and reduced motion, and which duels you hosted. Clearing site data can reset your preferences and prevent you from resuming a duel.</p>
 
-    <h2>Planned account features</h2>
-    <p>When game accounts open, Clerk will handle email verification, passwords, sign-in and recovery. The game will use Clerk’s account and session IDs to recognize you and protect your wallet. We’ll record balances, rewards and receipts to track changes and resolve disputes.</p>
-    <p>If you choose to link Patreon, a temporary cookie will connect your return from Patreon to the browser that started the request. We’ll ask Patreon for your user ID and save the link only after you confirm. Your Patreon email can differ from your game email.</p>
-    <p>Unlinking will leave your game account, wallet and link history intact. Neither unlinking nor deleting your game account cancels a Patreon membership. <a href="https://support.patreon.com/hc/en-us/articles/360005502572-Canceling-a-paid-membership">Cancel billing through Patreon</a>.</p>
+        <h2 id="accounts">Planned account features</h2>
+        <p>When game accounts open, Clerk will handle email verification, passwords, sign-in and recovery. The game will use Clerk’s account and session IDs to recognize you and protect your wallet. We’ll record balances, rewards and receipts to track changes and resolve disputes.</p>
+        <p>If you choose to link Patreon, a temporary cookie will connect your return from Patreon to the browser that started the request. We’ll ask Patreon for your user ID and save the link only after you confirm. Your Patreon email can differ from your game email.</p>
+        <p>Unlinking will leave your game account, wallet and link history intact. Neither unlinking nor deleting your game account cancels a Patreon membership. <a href="https://support.patreon.com/hc/en-us/articles/360005502572-Canceling-a-paid-membership">Cancel billing through Patreon</a>.</p>
 
-    <h2 id="deletion">Account deletion and cancellation</h2>
-    <p>Email <a href="mailto:contact@tekstrader.com">contact@tekstrader.com</a> to request deletion. Tell us where you played. Alpha and beta share one sign-in, so deletion covers both. Production has a separate account.</p>
-    <p>We handle requests manually. We’ll check that you control the email address you verified for the game and confirm which account to delete. If you’ve lost access to that email, contact us privately for help. Never send passwords or sign-in codes.</p>
-    <p>Once we confirm your request, we’ll suspend access, end active sessions and email you the exact deadline and time zone. You have <strong>30 days from confirmation</strong> to cancel. A second request won’t restart the clock.</p>
-    <p>To cancel, email the same address. If your cancellation arrives before the deadline, we’ll pause deletion while we verify it, then restore access. The time your email arrives counts, even if we read it later.</p>
-    <p>After the deadline, if you haven’t cancelled, we’ll delete your Clerk account and remove game records we no longer need. We’ll check each affected version of the game before confirming completion. A new account with the same email won’t inherit your old wallet or Patreon link.</p>
+        <h2 id="deletion">Account deletion and cancellation</h2>
+        <p>Email <a href="mailto:contact@tekstrader.com">contact@tekstrader.com</a> to request deletion. Tell us where you played. Alpha and beta share one sign-in, so deletion covers both. Production has a separate account.</p>
+        <p>We handle requests manually. We’ll check that you control the email address you verified for the game and confirm which account to delete. If you’ve lost access to that email, contact us privately for help. Never send passwords or sign-in codes.</p>
+        <p>Once we confirm your request, we’ll suspend access, end active sessions and email you the exact deadline and time zone. You have <strong>30 days from confirmation</strong> to cancel. A second request won’t restart the clock.</p>
+        <p>To cancel, email the same address. If your cancellation arrives before the deadline, we’ll pause deletion while we verify it, then restore access. The time your email arrives counts, even if we read it later.</p>
+        <p>After the deadline, if you haven’t cancelled, we’ll delete your Clerk account and remove game records we no longer need. We’ll check each affected version of the game before confirming completion. A new account with the same email won’t inherit your old wallet or Patreon link.</p>
 
-    <h2>How long we keep data</h2>
-    <p>We keep account and game records while needed to run your account and settle duels. After deletion we keep only records still needed to resolve disputes, prevent misuse of past links or meet legal obligations. We keep support emails and verification records as long as needed to handle and document your request.</p>
-    <p>We use logs for security and troubleshooting. Logs, backups and other operational copies expire on each provider’s schedule. The 30-day cancellation window doesn’t set those expiry dates.</p>
+        <h2 id="retention">How long we keep data</h2>
+        <p>We keep account and game records while needed to run your account and settle duels. After deletion we keep only records still needed to resolve disputes, prevent misuse of past links or meet legal obligations. We keep support emails and verification records as long as needed to handle and document your request.</p>
+        <p>We use logs for security and troubleshooting. Logs, backups and other operational copies expire on each provider’s schedule. The 30-day cancellation window doesn’t set those expiry dates.</p>
 
-    <h2>Privacy questions and complaints</h2>
-    <p>To access or correct your data, object to its use or raise a concern, email <a href="mailto:contact@tekstrader.com">contact@tekstrader.com</a>. Keep account details and invitations out of public GitHub issues. You can also <a href="https://privacy.gov.ph/filing-a-complaint/">file a complaint with the Philippine National Privacy Commission</a>.</p>
+        <h2 id="rights">Privacy questions and complaints</h2>
+        <p>To access or correct your data, object to its use or raise a concern, email <a href="mailto:contact@tekstrader.com">contact@tekstrader.com</a>. Keep account details and invitations out of public GitHub issues. You can also <a href="https://privacy.gov.ph/filing-a-complaint/">file a complaint with the Philippine National Privacy Commission</a>.</p>
+        <a href="#top">Back to top ↑</a>
+      </article>
+    </div>
   </main>
   <footer>
     <a href="mailto:contact@tekstrader.com"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@tekstrader.com</a>
